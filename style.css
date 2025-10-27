@@ -1,0 +1,38 @@
+#logo{
+background-color: brown;
+height: 200px;
+margin-top: -10px;
+margin-right: 200px;
+
+}
+
+
+.enlace{
+    display: flex;
+flex-direction: column;
+   margin-top: -150px;
+   text-align: right;
+
+}
+
+#web_oficial{
+    background-color: brown;
+}
+h1{
+    text-align: center;
+    margin-top: -220px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100px;
+    text-decoration: underline;
+    background-color: aquamarine;
+    margin-left: -60px;
+    margin-right: -60px;
+    height: 130px;
+
+
+}
+
+body{
+    background-color: beige;
+   
+}
